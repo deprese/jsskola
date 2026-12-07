@@ -1,0 +1,50 @@
+body {
+    background-color: blanchedalmond;
+    color: rgb(68, 9, 9);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+    outline-style: solid;
+    margin-left: 40%;
+    margin-right: 40%;
+}
+
+h3 {
+    text-align: center;
+    outline-style: solid;
+    margin-left: 40%;
+    margin-right: 40%;
+}
+
+
+h4 {
+    text-align: center;
+    outline-style: solid;
+    margin-left: 40%;
+    margin-right: 40%;
+}
+
+p {
+    width: 450px;
+    text-align: justify;
+    line-height: 1.5;
+    margin: 50px;
+}
+
+img {
+    margin: 0 100px;
+}
+
+.vpravo {
+    float: right;
+}
+
+.vlevo {
+    float: left;
+}
